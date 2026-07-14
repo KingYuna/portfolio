@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="monospace">
+  <rect width="800" height="450" fill="#f4f4f6"/>
+  <!-- browser chrome -->
+  <rect x="60" y="40" width="680" height="370" rx="12" fill="#ffffff" stroke="#e4e4e9"/>
+  <circle cx="88" cy="66" r="5" fill="#e4e4e9"/><circle cx="106" cy="66" r="5" fill="#e4e4e9"/><circle cx="124" cy="66" r="5" fill="#e4e4e9"/>
+  <line x1="60" y1="88" x2="740" y2="88" stroke="#e4e4e9"/>
+  
+  <rect x="90" y="112" width="180" height="16" rx="4" fill="#0c0c0e"/>
+  <rect x="90" y="140" width="120" height="10" rx="3" fill="#9c9ca6"/>
+  <!-- step indicator -->
+  <circle cx="98" cy="182" r="8" fill="#2e4bff"/><rect x="112" y="180" width="80" height="4" rx="2" fill="#2e4bff"/>
+  <circle cx="206" cy="182" r="8" fill="#2e4bff"/><rect x="220" y="180" width="80" height="4" rx="2" fill="#e4e4e9"/>
+  <circle cx="314" cy="182" r="8" fill="#e4e4e9"/><rect x="328" y="180" width="80" height="4" rx="2" fill="#e4e4e9"/>
+  <circle cx="422" cy="182" r="8" fill="#e4e4e9"/>
+  <!-- form -->
+  <rect x="90" y="214" width="300" height="36" rx="8" fill="#ffffff" stroke="#e4e4e9"/>
+  <rect x="90" y="262" width="300" height="36" rx="8" fill="#ffffff" stroke="#e4e4e9"/>
+  <rect x="90" y="310" width="140" height="40" rx="20" fill="#2e4bff"/>
+  <!-- side summary -->
+  <rect x="430" y="214" width="280" height="136" rx="12" fill="#f4f4f6"/>
+  <rect x="450" y="234" width="160" height="10" rx="3" fill="#9c9ca6"/>
+  <rect x="450" y="256" width="240" height="8" rx="3" fill="#e4e4e9"/>
+  <rect x="450" y="274" width="240" height="8" rx="3" fill="#e4e4e9"/>
+  <rect x="450" y="292" width="180" height="8" rx="3" fill="#e4e4e9"/>
+
+  <text x="90" y="395" font-size="13" fill="#9c9ca6">BANCASSURANCE / 180+ SCREENS</text>
+</svg>

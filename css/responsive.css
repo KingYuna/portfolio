@@ -1,0 +1,160 @@
+/* ==========================================================================
+   responsive.css — 반응형 대응
+
+   [브레이크포인트 전략]
+   - Desktop  : 기본 (1201px ~)
+   - Laptop   : ~1200px  레이아웃 밀도 조정
+   - Tablet   : ~1024px  2단 → 1~2단 재배치, GNB → 햄버거
+   - Mobile   : ~768px   1단 스택, 터치 타깃 확대
+   - Small    : ~480px   타이포·간격 축소
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Laptop (~1200px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  :root {
+    --container-max: 1024px;
+  }
+
+  .hero__meta {
+    gap: var(--space-6);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Tablet (~1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  /* GNB → 햄버거 전환 */
+  .gnb { display: none; }
+  .header__menu-btn { display: flex; }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  .about__cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .skills__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .strengths__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .strength:nth-child(4) { grid-column: auto; }
+
+  /* 커스텀 커서는 터치 환경에서 의미 없음 */
+  .cursor { display: none; }
+}
+
+/* --------------------------------------------------------------------------
+   Mobile (~768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  :root {
+    --space-section: 5rem;
+    --header-h: 64px;
+  }
+
+  .hero__grid {
+    background-size: 40px 40px;
+    /* 터치 환경: 커서 대신 중앙 고정 스포트라이트 */
+    -webkit-mask-image: radial-gradient(
+      260px circle at 50% 35%,
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.12) 60%,
+      rgba(0, 0, 0, 0.05)
+    );
+    mask-image: radial-gradient(
+      260px circle at 50% 35%,
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.12) 60%,
+      rgba(0, 0, 0, 0.05)
+    );
+  }
+
+  .hero__meta {
+    flex-wrap: wrap;
+    gap: var(--space-3) var(--space-6);
+  }
+  .hero__meta-item strong { font-size: 1.625rem; }
+
+  .about__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: var(--space-3);
+  }
+  .timeline__item {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+  .timeline__item::before {
+    left: calc(-1 * var(--space-3) - 4.5px);
+  }
+
+  .projects__list {
+    grid-template-columns: 1fr;
+  }
+  /* 터치 환경에서는 화살표 항상 노출 (hover 불가) */
+  .project-card__arrow {
+    opacity: 1;
+    transform: rotate(-45deg);
+  }
+
+  .project-modal__inner {
+    padding: var(--space-4);
+    padding-top: var(--space-6);
+  }
+  .project-modal__meta {
+    grid-template-columns: 1fr;
+  }
+
+  .strengths__list {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__inner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  /* 철학 인용문 모바일 줄바꿈 해제 */
+  .br-m { display: none; }
+}
+
+/* --------------------------------------------------------------------------
+   Small Mobile (~480px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  :root {
+    --text-hero: 2.5rem;
+    --space-section: 4rem;
+  }
+
+  .hero__eyebrow {
+    flex-wrap: wrap;
+    gap: var(--space-1);
+  }
+  .hero__eyebrow-divider { display: none; }
+
+  .hero__desc br { display: none; }
+
+  .contact__cta {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   포인터 없는 기기(터치 전용) — 커서·마그네틱 비활성 보조
+   -------------------------------------------------------------------------- */
+@media (hover: none) {
+  .cursor { display: none; }
+}

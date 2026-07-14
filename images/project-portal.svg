@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="monospace">
+  <rect width="800" height="450" fill="#f4f4f6"/>
+  <!-- browser chrome -->
+  <rect x="60" y="40" width="680" height="370" rx="12" fill="#ffffff" stroke="#e4e4e9"/>
+  <circle cx="88" cy="66" r="5" fill="#e4e4e9"/><circle cx="106" cy="66" r="5" fill="#e4e4e9"/><circle cx="124" cy="66" r="5" fill="#e4e4e9"/>
+  <line x1="60" y1="88" x2="740" y2="88" stroke="#e4e4e9"/>
+  
+  <!-- kpi cards -->
+  <rect x="90" y="112" width="146" height="70" rx="12" fill="#f4f4f6"/>
+  <rect x="246" y="112" width="146" height="70" rx="12" fill="#f4f4f6"/>
+  <rect x="402" y="112" width="146" height="70" rx="12" fill="#f4f4f6"/>
+  <rect x="558" y="112" width="152" height="70" rx="12" fill="#2e4bff"/>
+  <rect x="106" y="128" width="60" height="8" rx="3" fill="#9c9ca6"/><rect x="106" y="148" width="90" height="16" rx="4" fill="#0c0c0e"/>
+  <rect x="262" y="128" width="60" height="8" rx="3" fill="#9c9ca6"/><rect x="262" y="148" width="90" height="16" rx="4" fill="#0c0c0e"/>
+  <rect x="418" y="128" width="60" height="8" rx="3" fill="#9c9ca6"/><rect x="418" y="148" width="90" height="16" rx="4" fill="#0c0c0e"/>
+  <rect x="574" y="128" width="60" height="8" rx="3" fill="#ffffff" opacity="0.6"/><rect x="574" y="148" width="90" height="16" rx="4" fill="#ffffff"/>
+  <!-- chart -->
+  <rect x="90" y="198" width="400" height="160" rx="12" fill="#ffffff" stroke="#e4e4e9"/>
+  <polyline points="120,320 190,290 260,300 330,250 400,262 460,226" fill="none" stroke="#2e4bff" stroke-width="3"/>
+  <circle cx="460" cy="226" r="5" fill="#2e4bff"/>
+  <!-- table -->
+  <rect x="506" y="198" width="204" height="160" rx="12" fill="#ffffff" stroke="#e4e4e9"/>
+  <rect x="522" y="216" width="172" height="9" rx="3" fill="#0c0c0e"/>
+  <rect x="522" y="240" width="172" height="8" rx="3" fill="#e4e4e9"/>
+  <rect x="522" y="262" width="172" height="8" rx="3" fill="#e4e4e9"/>
+  <rect x="522" y="284" width="172" height="8" rx="3" fill="#e4e4e9"/>
+  <rect x="522" y="306" width="120" height="8" rx="3" fill="#e4e4e9"/>
+
+  <text x="90" y="395" font-size="13" fill="#9c9ca6">ADMIN PORTAL / DATA DASHBOARD</text>
+</svg>

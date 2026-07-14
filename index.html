@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YUNA — UI/UX Publisher Portfolio</title>
+
+  <!-- SEO -->
+  <meta name="description" content="금융 서비스 퍼블리싱 5년+, 방카슈랑스·인터넷뱅킹 프로젝트를 경험한 UI/UX 퍼블리셔 유나의 포트폴리오입니다." />
+  <meta name="author" content="YUNA" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="YUNA — UI/UX Publisher" />
+  <meta property="og:description" content="디자인을 정확하게 구현하고, 서비스 맥락을 이해하는 퍼블리셔" />
+  <meta property="og:image" content="./images/og-image.png" />
+
+  <!-- Fonts : Pretendard(본문) / Archivo(디스플레이) / IBM Plex Mono(라벨·수치) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <!-- 키보드 사용자를 위한 스킵 링크 -->
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- 스크롤 진행 바 -->
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
+
+  <!-- 커스텀 커서 (데스크톱 전용, JS에서 활성화) -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ===============================
+       Header
+  ================================ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="header__logo" aria-label="맨 위로 이동">
+        <span class="header__logo-mark">WANG </span>YUNA<span class="header__logo-dot">.</span>
+      </a>
+
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul class="gnb__list">
+          <li><a href="#about" class="gnb__link" data-i18n="nav.about">About</a></li>
+          <li><a href="#career" class="gnb__link" data-i18n="nav.career">Career</a></li>
+          <li><a href="#projects" class="gnb__link" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#skills" class="gnb__link" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#strengths" class="gnb__link" data-i18n="nav.strengths">Strengths</a></li>
+          <li><a href="#contact" class="gnb__link gnb__link--cta" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__lang" role="group" aria-label="언어 선택">
+          <button type="button" class="header__lang-btn is-active" id="langKoBtn" aria-label="한국어로 변경" aria-pressed="true" data-lang="ko">KO</button>
+          <button type="button" class="header__lang-btn" id="langEnBtn" aria-label="Switch to English" aria-pressed="false" data-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="header__theme-btn" id="themeBtn" aria-label="다크 모드로 변경" aria-pressed="false">
+          <span aria-hidden="true">☀</span>
+        </button>
+
+        <button type="button" class="header__menu-btn" id="menuBtn"
+                aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+          <span class="header__menu-line"></span>
+          <span class="header__menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 모바일 내비게이션 -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴" aria-hidden="true">
+    <ul class="mobile-nav__list">
+      <li><a href="#about" class="mobile-nav__link">About</a></li>
+      <li><a href="#career" class="mobile-nav__link">Career</a></li>
+      <li><a href="#projects" class="mobile-nav__link">Projects</a></li>
+      <li><a href="#skills" class="mobile-nav__link">Skills</a></li>
+      <li><a href="#strengths" class="mobile-nav__link">Strengths</a></li>
+      <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+
+    <!-- ===============================
+         1. Hero
+    ================================ -->
+    <section class="hero" id="hero">
+      <!-- 커서 반응형 그리드 배경 -->
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="hero__inner container">
+        <p class="hero__eyebrow reveal-line">
+          <span class="mono" data-i18n="hero.eyebrow1">UI/UX PUBLISHER</span>
+          <span class="hero__eyebrow-divider"></span>
+          <span class="mono" data-i18n="hero.eyebrow2">5+ YEARS EXPERIENCE</span>
+        </p>
+
+        <h1 class="hero__title">
+          <span class="hero__title-line"><span data-i18n-html="hero.titleLine1">디자인과 코드</span></span>
+          <span class="hero__title-line"><span data-i18n-html="hero.titleLine2">그 사이의 <em>정밀함</em></span></span>
+        </h1>
+
+        <p class="hero__desc reveal-line" data-i18n-html="hero.desc">
+          사용자 경험을 고려한 인터페이스를
+          시맨틱한 마크업과 견고한 구조로 구현합니다.<br />
+          픽셀 그 이상 — 사용자와 동료 모두를 위한 퍼블리싱을 합니다.
+        </p>
+
+        <div class="hero__meta reveal-line">
+          <div class="hero__meta-item">
+            <strong class="mono counter" data-count="5">0</strong><span class="mono" data-i18n="hero.yearsLabel">+ Years</span>
+          </div>
+          <div class="hero__meta-item">
+            <strong class="mono counter" data-count="12">0</strong><span class="mono" data-i18n="hero.projectsLabel">Projects</span>
+          </div>
+          <div class="hero__meta-item">
+            <strong class="mono counter" data-count="100">0</strong><span class="mono" data-i18n="hero.clientsLabel">+ SCREENS</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="아래로 스크롤">
+        <span class="mono">SCROLL</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ===============================
+         2. About Me
+    ================================ -->
+    <section class="about section" id="about">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__index mono" data-i18n="about.index">About</span>
+          <h2 class="section__title" data-i18n-html="about.title">정확하게 만들고,<br />맥락을 이해합니다</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__intro reveal">
+            <p data-i18n="about.intro1">
+              사용자 경험을 고려한 인터페이스를 정확하게 구현하고, 유지보수와 협업까지 고려한 구조를 만드는 UI/UX 퍼블리셔입니다.
+            </p>
+            <p data-i18n="about.intro2">
+              5년 이상 다양한 웹·모바일 프로젝트를 수행하며, ​은행·보험 등 금융 SI 프로젝트를 중심으로 방카슈랑스 시스템, ​인터넷뱅킹, ​업무 포털 등 대규모 서비스를 퍼블리싱해 왔습니다.
+            </p>
+            <p data-i18n="about.intro3">
+              WebSquare와 Nexacro 같은 엔터프라이즈 UI 프레임워크는 물론, HTML, CSS, JavaScript 기반의 표준 웹 기술까지 폭넓게 활용하며 레거시 환경과 모던 웹 환경 모두에 유연하게 대응합니다.
+            </p>
+            <blockquote class="about__philosophy">
+              <span class="mono about__philosophy-label" data-i18n="about.philosophyLabel">Work Philosophy</span>
+              <p data-i18n-html="about.philosophyText">“좋은 퍼블리싱은 디자인을 구현하는 것이 아니라, <br class="br-m" />오래 사용할 수 있는 경험을 만드는 일이라고 믿습니다.”</p>
+            </blockquote>
+          </div>
+
+          <ul class="about__cards" aria-label="강점 3가지">
+            <li class="about__card reveal">
+              <span class="about__card-num mono">S.01</span>
+              <h3 data-i18n="about.card1Title">디테일 재현력</h3>
+              <p data-i18n="about.card1Desc">디자인 시안을 픽셀 단위까지 구현하며, 인터랙션의 타이밍과 움직임까지 코드로 정확하게 표현합니다.</p>
+            </li>
+            <li class="about__card reveal">
+              <span class="about__card-num mono">S.02</span>
+              <h3 data-i18n="about.card2Title">복잡한 서비스 이해</h3>
+              <p data-i18n="about.card2Desc">금융 서비스를 비롯한 다양한 업무 시스템의 흐름을 이해하고, 사용자와 개발자 모두를 고려한 화면 구조를 구현합니다.</p>
+            </li>
+            <li class="about__card reveal">
+              <span class="about__card-num mono">S.03</span>
+              <h3 data-i18n="about.card3Title">협업 가능한 코드</h3>
+              <p data-i18n="about.card3Desc">유지보수를 고려한 구조와 명확한 네이밍, 공통 컴포넌트화를 통해 함께 일하기 좋은 코드를 작성합니다.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         3. Career
+    ================================ -->
+    <section class="career section section--dark" id="career">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__index mono">Career</span>
+          <h2 class="section__title">일해 온 시간</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__period mono">2021.02 — 현재</div>
+            <div class="timeline__body">
+              <h3 class="timeline__company">이음시스템즈 <span class="timeline__role mono">UI/UX팀 · 대리</span></h3>
+              <p class="timeline__project">Banking & Insurance SI Projects</p>
+              <ul class="timeline__tasks">
+                <li>은행·보험 방카슈랑스 시스템 구축 및 운영 프로젝트 퍼블리싱</li>
+                <li>인터넷뱅킹, 업무 포털, 행원 단말 등 금융 서비스 UI 구현</li>
+                <li>WebSquare, Nexacro, HTML/CSS/JavaScript 기반 UI 퍼블리싱</li>
+                <li>공통 컴포넌트 및 화면 정책을 반영한 일관된 UI 구조 구현</li>
+                <li>기획자·개발자·디자이너와 협업하여 화면 검토, QA 및 UAT 지원</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__period mono">2019.03 — 2021.01</div>
+            <div class="timeline__body">
+              <h3 class="timeline__company">이음시스템즈 <span class="timeline__role mono">IT서비스 사업본부 · 인턴</span></h3>
+              <p class="timeline__project">UI Publishing Support</p>
+              <ul class="timeline__tasks">
+                <li>금융 서비스 프로젝트의 UI 퍼블리싱 및 화면 수정 지원</li>
+                <li>HTML, CSS, JavaScript 기반 화면 구현 및 유지보수 참여</li>
+                <li>공통 UI 가이드에 맞춘 화면 스타일 적용 및 일관성 유지</li>
+                <li>다양한 브라우저 환경에서 화면 테스트 및 오류 수정 지원</li>
+                <li>실무 프로젝트 참여를 통해 퍼블리싱 업무와 협업 프로세스 습득</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===============================
+         4. Featured Projects
+    ================================ -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__index mono" data-i18n="projects.index">Featured Projects</span>
+          <h2 class="section__title" data-i18n="projects.title">문제를 풀어 온 기록</h2>
+        </header>
+
+        <ul class="projects__list">
+          <!-- 작업중
+          <li class="project-card reveal" data-project="banca">
+            <button type="button" class="project-card__btn" aria-haspopup="dialog">
+              <figure class="project-card__thumb">
+                <img src="./images/project-banca.svg" alt="방카슈랑스 시스템 화면 구성 미리보기" loading="lazy" />
+              </figure>
+              <div class="project-card__info">
+                <span class="project-card__period mono">2023 — 2026</span>
+                <h3 class="project-card__title" data-i18n="projects.bancaTitle">방카슈랑스 통합 시스템</h3>
+                <p class="project-card__summary" data-i18n="projects.bancaSummary">180+ 화면 규모의 보험 가입 프로세스, 공통 컴포넌트로 구조화</p>
+                <div class="project-card__tags">
+                  <span class="tag mono">Websquare</span>
+                  <span class="tag mono">HTML/CSS</span>
+                  <span class="tag mono">JavaScript</span>
+                  <span class="tag mono">접근성</span>
+                </div>
+              </div>
+              <span class="project-card__arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
+
+          <li class="project-card reveal" data-project="banking">
+            <button type="button" class="project-card__btn" aria-haspopup="dialog">
+              <figure class="project-card__thumb">
+                <img src="./images/project-banking.svg" alt="인터넷뱅킹 리뉴얼 화면 미리보기" loading="lazy" />
+              </figure>
+              <div class="project-card__info">
+                <span class="project-card__period mono">2021 — 2023</span>
+                <h3 class="project-card__title" data-i18n="projects.bankingTitle">A은행 인터넷뱅킹 리뉴얼</h3>
+                <p class="project-card__summary" data-i18n="projects.bankingSummary">레거시 환경 위에서의 반응형 구현과 크로스브라우징</p>
+                <div class="project-card__tags">
+                  <span class="tag mono">반응형</span>
+                  <span class="tag mono">Nexacro</span>
+                  <span class="tag mono">jQuery</span>
+                  <span class="tag mono">IE11 대응</span>
+                </div>
+              </div>
+              <span class="project-card__arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
+
+          <li class="project-card reveal" data-project="portal">
+            <button type="button" class="project-card__btn" aria-haspopup="dialog">
+              <figure class="project-card__thumb">
+                <img src="./images/project-portal.svg" alt="업무 포털 대시보드 미리보기" loading="lazy" />
+              </figure>
+              <div class="project-card__info">
+                <span class="project-card__period mono">2020 — 2021</span>
+                <h3 class="project-card__title" data-i18n="projects.portalTitle">B생명 업무 포털</h3>
+                <p class="project-card__summary" data-i18n="projects.portalSummary">데이터 밀도 높은 대시보드의 정보 위계 설계와 구현</p>
+                <div class="project-card__tags">
+                  <span class="tag mono">Dashboard</span>
+                  <span class="tag mono">jQuery</span>
+                  <span class="tag mono">Chart</span>
+                </div>
+              </div>
+              <span class="project-card__arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
+
+          <li class="project-card reveal" data-project="pizza">
+            <button type="button" class="project-card__btn" aria-haspopup="dialog">
+              <figure class="project-card__thumb">
+                <img src="./images/project-pizza.svg" alt="OLD ROUTE PIZZA 사이드 프로젝트 미리보기" loading="lazy" />
+              </figure>
+              <div class="project-card__info">
+                <span class="project-card__period mono">2026 · Side Project</span>
+                <h3 class="project-card__title" data-i18n="projects.pizzaTitle">OLD ROUTE PIZZA</h3>
+                <p class="project-card__summary" data-i18n="projects.pizzaSummary">Vanilla JS로 완성한 브랜드 웹사이트 — 다크모드·코드 감사까지</p>
+                <div class="project-card__tags">
+                  <span class="tag mono">Vanilla JS</span>
+                  <span class="tag mono">Dark Mode</span>
+                  <span class="tag mono">기획·디자인</span>
+                </div>
+              </div>
+              <span class="project-card__arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
+          -->
+          <li class="project-card reveal" data-project="kjm">
+            <button type="button" class="project-card__btn" aria-haspopup="dialog">
+              <figure class="project-card__thumb">
+                <img src="./images/project-kjm.svg" alt="광주은행 모바일 방카슈랑스 구축" loading="lazy" />
+              </figure>
+              <div class="project-card__info">
+                <span class="project-card__period mono">2021.11 — 2022.05</span>
+                <h3 class="project-card__title" data-i18n="projects.kjmTitle">광주은행 모바일 방카슈랑스 구축</h3>
+                <p class="project-card__summary" data-i18n="projects.kjmSummary">모바일 환경에 최적화된 방카슈랑스 서비스 구축 프로젝트</p>
+                <div class="project-card__tags">
+                  <span class="tag mono">HTML/CSS</span>
+                  <span class="tag mono">JAVASCRIPT/JQUERY</span>
+                  <span class="tag mono">반응형</span>
+                </div>
+              </div>
+              <span class="project-card__arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
+
+          <li class="project-card reveal" data-project="kb">
+            <button type="button" class="project-card__btn" aria-haspopup="dialog">
+              <figure class="project-card__thumb">
+                <img src="./images/kb-wise-fund.png" alt="KB생명 변액보험(WISE 펀드) 시스템 구축 프로젝트 미리보기" loading="lazy" />
+              </figure>
+              <div class="project-card__info">
+                <span class="project-card__period mono">2021.06 — 2021.10</span>
+                <h3 class="project-card__title" data-i18n="projects.kbTitle">KB생명 변액보험(WISE 펀드) 시스템 구축</h3>
+                <p class="project-card__summary" data-i18n="projects.kbSummary">변액보험 투자 정보를 차트와 그래프로 제공하는 사용자 화면 구축 프로젝트</p>
+                <div class="project-card__tags">
+                  <span class="tag mono">HTML/CSS</span>
+                  <span class="tag mono">JAVASCRIPT/JQUERY</span>
+                  <span class="tag mono">반응형</span>
+                </div>
+              </div>
+              <span class="project-card__arrow" aria-hidden="true">→</span>
+            </button>
+          </li>
+
+        </ul>
+      </div>
+
+      <!-- 프로젝트 상세 모달 -->
+      <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+        <div class="project-modal__inner">
+          <button type="button" class="project-modal__close" id="modalClose" aria-label="상세 닫기">×</button>
+          <span class="project-modal__period mono" id="modalPeriod"></span>
+          <h3 class="project-modal__title" id="modalTitle"></h3>
+
+          <dl class="project-modal__meta">
+            <div><dt class="mono">Role</dt><dd id="modalRole"></dd></div>
+            <div><dt class="mono">Contribution</dt><dd id="modalContribution"></dd></div>
+            <div><dt class="mono">Stack</dt><dd id="modalStack"></dd></div>
+          </dl>
+
+          <figure class="project-modal__thumb">
+            <img src="" alt="" id="modalImage" loading="lazy" />
+          </figure>
+
+          <div class="project-modal__section">
+            <h4 class="mono">Problem</h4>
+            <p id="modalProblem"></p>
+          </div>
+          <div class="project-modal__section">
+            <h4 class="mono">Solution</h4>
+            <p id="modalSolution"></p>
+          </div>
+          <div class="project-modal__section project-modal__section--result">
+            <h4 class="mono">Result</h4>
+            <p id="modalResult"></p>
+          </div>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- ===============================
+         5. Skills
+    ================================ -->
+    <section class="skills section section--gray" id="skills">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__index mono" data-i18n="skills.index">Skills</span>
+          <h2 class="section__title" data-i18n="skills.title">다루는 도구들</h2>
+        </header>
+
+        <div class="skills__grid">
+          <div class="skills__group reveal">
+            <h3 class="skills__group-title mono" data-i18n="skills.groupPublishing">Publishing</h3>
+            <ul class="skills__list">
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">&lt;/&gt;</span>
+                  <span class="skill__name">HTML5 / Semantic Markup</span>
+                  <span class="skill__level mono" data-level="95">95%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 95%"></span></div>
+                <p class="skill__desc">웹 표준을 고려한 시맨틱 마크업 및 웹 표준 기반 구조 설계</p>
+              </li>
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">{}</span>
+                  <span class="skill__name">CSS3 / Responsive</span>
+                  <span class="skill__level mono" data-level="90">90%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 90%"></span></div>
+                <p class="skill__desc">반응형 레이아웃 및 컴포넌트 스타일링</p>
+              </li>
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">A11y</span>
+                  <span class="skill__name">Web Accessibility</span>
+                  <span class="skill__level mono" data-level="85">85%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 85%"></span></div>
+                <p class="skill__desc">웹 접근성을 고려한 UI 구현</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills__group reveal">
+            <h3 class="skills__group-title mono" data-i18n="skills.groupFrontend">Front-End</h3>
+            <ul class="skills__list">
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">JS</span>
+                  <span class="skill__name">JavaScript (ES6+)</span>
+                  <span class="skill__level mono" data-level="80">80%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 80%"></span></div>
+                <p class="skill__desc">UI 인터랙션 및 기능 구현</p>
+              </li>
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">jQ</span>
+                  <span class="skill__name">jQuery</span>
+                  <span class="skill__level mono" data-level="90">90%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 90%"></span></div>
+                <p class="skill__desc">UI 구현 및 레거시 유지보수</p>
+              </li>
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">UI</span>
+                  <span class="skill__name">Websquare / Nexacro</span>
+                  <span class="skill__level mono" data-level="85">85%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 85%"></span></div>
+                <p class="skill__desc">컴포넌트 기반 화면 구현</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills__group reveal">
+            <h3 class="skills__group-title mono" data-i18n="skills.groupPlanning">Planning &amp; Tools</h3>
+            <ul class="skills__list">
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">Fg</span>
+                  <span class="skill__name">Figma / Zeplin</span>
+                  <span class="skill__level mono" data-level="80">80%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 80%"></span></div>
+                <p class="skill__desc">디자인 시안 분석 및 협업</p>
+              </li>
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">Git</span>
+                  <span class="skill__name">Git / SVN</span>
+                  <span class="skill__level mono" data-level="75">75%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 75%"></span></div>
+                <p class="skill__desc">형상 관리 및 협업</p>
+              </li>
+              <li class="skill">
+                <div class="skill__head">
+                  <span class="skill__icon" aria-hidden="true">Doc</span>
+                  <span class="skill__name">화면 설계 · 가이드 문서</span>
+                  <span class="skill__level mono" data-level="85">85%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__bar-fill" style="--level: 85%"></span></div>
+                <p class="skill__desc">퍼블리싱 가이드, 공통 컴포넌트 문서화, 화면 흐름 검토</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         6. Strengths
+    ================================ -->
+    <section class="strengths section" id="strengths">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__index mono" data-i18n="strengths.index">Strengths</span>
+          <h2 class="section__title" data-i18n="strengths.title">이런 팀원입니다</h2>
+        </header>
+
+        <ul class="strengths__list">
+          <li class="strength reveal">
+            <span class="strength__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>
+            </span>
+            <h3 data-i18n="strengths.item1Title">서비스 이해</h3>
+            <p data-i18n="strengths.item1Desc">기획 의도와 사용자 경험을 함께 고려하며 화면을 구현합니다. 단순히 디자인을 구현하는 것이 아니라 서비스 흐름을 이해하는 퍼블리싱을 지향합니다.</p>
+          </li>
+          <li class="strength reveal">
+            <span class="strength__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
+            </span>
+            <h3 data-i18n="strengths.item2Title">기획 관점의 퍼블리싱</h3>
+            <p data-i18n="strengths.item2Desc">화면을 만들기 전에 “왜 이 화면인가”를 먼저 봅니다. 기획 의도가 흐려지는 지점을 발견하면 먼저 제안합니다.</p>
+          </li>
+          <li class="strength reveal">
+            <span class="strength__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>
+            </span>
+            <h3 data-i18n="strengths.item3Title">견고한 퍼블리싱</h3>
+            <p data-i18n="strengths.item3Desc">재사용 가능한 컴포넌트와 일관된 네이밍을 기반으로 개발합니다. 유지보수가 쉽고 확장 가능한 구조를 항상 고려합니다.</p>
+          </li>
+          <li class="strength reveal">
+            <span class="strength__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3 2.5-5 6-5s6 2 6 5M14.5 15.5c2.8.2 5 1.8 5 4.5"/></svg>
+            </span>
+            <h3 data-i18n="strengths.item4Title">협업 능력</h3>
+            <p data-i18n="strengths.item4Desc">기획·디자인·개발 사이의 번역가 역할을 합니다. 각 직군의 언어로 이슈를 설명하고 접점을 만듭니다.</p>
+          </li>
+          <li class="strength reveal">
+            <span class="strength__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+            <h3 data-i18n="strengths.item5Title">문제 해결 능력</h3>
+            <p data-i18n="strengths.item5Desc">예상하지 못한 이슈나 변경 사항에도 유연하게 대응합니다. 원인을 빠르게 파악하고 가장 효율적인 해결 방안을 찾아 적용합니다.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===============================
+         7. Contact
+    ================================ -->
+    <section class="contact section section--dark" id="contact">
+      <div class="container">
+        <p class="contact__eyebrow mono reveal" data-i18n="contact.eyebrow">Contact</p>
+        <h2 class="contact__title reveal" data-i18n-html="contact.title">
+          함께 일할<br /><em>퍼블리셔</em>를 찾고 계신가요?
+        </h2>
+        <a href="mailto:wyuna4380@naver.com" class="contact__cta magnetic reveal">
+          <span data-i18n="contact.cta">메일 보내기</span>
+          <span class="contact__cta-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===============================
+       Footer
+  ================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy mono" data-i18n="footer.copy">© 2026 YUNA. Built with HTML, CSS &amp; Vanilla JS.</p>
+      <ul class="footer__links">
+        <li><a href="mailto:wyuna4380@naver.com" class="footer__link" data-i18n="footer.email">Email</a></li>
+        <li><a href="https://github.com/KingYuna" target="_blank" rel="noopener noreferrer" class="footer__link">GitHub</a></li>
+        <li><a href="https://notion.so/" target="_blank" rel="noopener noreferrer" class="footer__link">Notion</a></li>
+        <li><a href="https://velog.io/@king-yuna/posts" target="_blank" rel="noopener noreferrer" class="footer__link">Velog</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button type="button" class="top-btn" id="topBtn" aria-label="맨 위로 이동">
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <!-- Scripts -->
+  <script src="./js/main.js" defer></script>
+  <script src="./js/animation.js" defer></script>
+</body>
+</html>
